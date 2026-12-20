@@ -1,0 +1,12 @@
+# Original DOS game data and Amiga binaries
+*.SPF binary
+*.COL binary
+*.VGA binary
+*.LVL binary
+*.REC binary
+*.SND binary
+*.DAT binary
+*.EXE binary
+*.ico binary
+*.bin binary
+*.png binary
