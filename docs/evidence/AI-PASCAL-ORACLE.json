@@ -1,0 +1,6 @@
+{
+  "oracle": "actual PAC2.PAS normal/cagado compiled by FPC3.2.4, random(n) overridden to explicitchoice; not DOS runtime",
+  "cases": 36864,
+  "mismatches": 0,
+  "examples": []
+}

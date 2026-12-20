@@ -1,0 +1,5 @@
+# Level 1, one player, no input: ghosts leave the pen and hunt the idle pacman.
+level 1
+mode single
+iterations 3000
+seeds 12345

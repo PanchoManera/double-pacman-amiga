@@ -1,0 +1,72 @@
+{
+  "scope": "Static read-only audit. A match means exact expected QA files, not a game release.",
+  "disks": [
+    {
+      "adf_sha256": "17993ab9ea7dadd6bcae19a0d16acbef07a3edf2097d11bae30fb6e18a61cfa7",
+      "disk": "input-diagnostic.adf",
+      "files": {
+        "c/execute": {
+          "bytes": 220,
+          "sha256": "f65bb0c4fa341e27b080290cc383aa9ff3f71ef64c3aa7934be04470bbcfa2d0"
+        },
+        "doublepacman": {
+          "bytes": 108728,
+          "sha256": "01e2da205a8ff103d112f3412f57b455778f72c4721d0c5f83f092bdc1de8280"
+        },
+        "s/startup-sequence": {
+          "bytes": 13,
+          "sha256": "1e3240a7d4d38e1e657829725e3ffd5a58157b680ae58d5849eddbd260374bbf"
+        }
+      },
+      "identity_match": true,
+      "issues": [],
+      "scope": "generic input diagnostic"
+    },
+    {
+      "adf_sha256": "639700ede1fe9531a243c181e8d44dbe4e20564ccb438ad00a84be3e97d11081",
+      "disk": "DoublePacman-native-boot.adf",
+      "files": {
+        "c/execute": {
+          "bytes": 220,
+          "sha256": "85103d85b2db4ea181f892bbc6ce41fbff432e429989b12eb511b7575aeb28a9"
+        },
+        "doublepacman": {
+          "bytes": 163488,
+          "sha256": "c99fdf3d031ada8aff61de5d821a82e842d3f867cf5b7937175b184b520872df"
+        },
+        "s/startup-sequence": {
+          "bytes": 13,
+          "sha256": "1e3240a7d4d38e1e657829725e3ffd5a58157b680ae58d5849eddbd260374bbf"
+        }
+      },
+      "identity_match": true,
+      "issues": [],
+      "scope": "generic blitter diagnostic"
+    },
+    {
+      "adf_sha256": "e63c3098762024dda2566d8014b66b50089afb6ff877ff96469830c19e72f13e",
+      "disk": "doublepac-qa.adf",
+      "files": {
+        "c/execute": {
+          "bytes": 4712,
+          "sha256": "83ead51f8b381734860b82c6c7d4e1fa72220f82363ed2ace49618a5f7d5d972"
+        },
+        "doublepacman": {
+          "bytes": 267724,
+          "sha256": "9ba2c0c5a1b92e83198c18d6b25ffd98fe99196f879e3990691c1fef599d42c1"
+        },
+        "s/startup-sequence": {
+          "bytes": 29,
+          "sha256": "f79dad746e9a7837aa1d915cb18f59ad744e5ef714de94d375dc9cca6da9d784"
+        }
+      },
+      "identity_match": false,
+      "issues": [
+        "unexpected contents of s/startup-sequence",
+        "unexpected contents of c/execute",
+        "unexpected entry c/avail"
+      ],
+      "scope": "older instrumented build with private WB utilities"
+    }
+  ]
+}

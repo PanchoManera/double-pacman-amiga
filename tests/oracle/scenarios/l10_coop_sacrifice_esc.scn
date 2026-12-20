@@ -1,0 +1,16 @@
+# Level 10, cooperative. Both players steer a little, each sacrifices one life
+# with its key ('1' = scancode 2, '2' = scancode 3), then Esc ends main_loop2.
+# Exercises perdi_vida/perdi_vida2 death sequence (cm1/cm2 up to 430),
+# respawn immunity (conta_inmunidad) and END until.
+level 10
+mode cooperative
+iterations 4000
+seeds 99 100
+keys 1 75 32           # p1 left, p2 right (D)
+keys 40 72 17          # p1 up, p2 up (W)
+keys 120 80 31         # p1 down, p2 down (S)
+keys 200 2             # p1 sacrifices a life
+keys 202
+keys 700 3             # p2 sacrifices a life
+keys 702 77 30         # p1 right, p2 left (A)
+keys 1500 1            # Esc

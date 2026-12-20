@@ -1,0 +1,158 @@
+{
+  "target": "A500 PAL 68000 OCS cycle-exact,512KiB total,zero slow/fast/no HDD",
+  "measured_candidate_sha256": "7846253db2dae4218ab99a7aa3e56269be47bd5ae7523e80d6b83be8fb75df39",
+  "measured_frames": 120,
+  "measured_pal_ticks": 120,
+  "max_gap": 1,
+  "sample_fps": 50,
+  "scope": "Short idle gameplay sample, level001; not sustained/all levels certification",
+  "avail_before_after": {
+    "available": 416856,
+    "in_use": 99008,
+    "maximum": 515864,
+    "largest": 416080,
+    "fast": 0
+  },
+  "pending_candidate_sha256": "d46e56e0d32d2573a18202773cb68c4978c9ba1a5107118a9c3e1926c9337588",
+  "pending_candidate_scope": "1500frames, clipping,66banks and simultaneous fruit/ghost score popups; not same as measured candidate",
+  "pending_title_candidate": "/tmp/dpac-title/DoublePacman",
+  "boot_adf": "emulators/a500-512-qa/doublepac-qa.adf",
+  "warning": "Diagnostic ADF includes user-owned WB1.3 Execute/Avail, not cleared for redistribution",
+  "prolonged": {
+    "candidate_sha256": "d46e56e0d32d2573a18202773cb68c4978c9ba1a5107118a9c3e1926c9337588",
+    "game_frames": 1500,
+    "pal_ticks": 1504,
+    "max_gap": 2,
+    "average_fps": 49.86702127659574,
+    "scope": "level001 idle play with fruit/death engine active; not automated all paths",
+    "cleanup": "DOS prompt restored; before/afterAvail identical"
+  },
+  "ecs_title_test": {
+    "target": "A500+ ECS configured512KB,KS1.3,noHDD",
+    "game_frames": 963,
+    "pal_ticks": 966,
+    "max_gap": 2,
+    "input": "Space starts,W movesblue,Escape returnsDOS",
+    "scope": "Title candidate,earlier50Hzlogic,notlatest100Hzcandidate",
+    "avail_before_after_same": true
+  },
+  "original_cadence_test": {
+    "game_frames": 1500,
+    "pal_ticks": 1639,
+    "max_gap": 2,
+    "average_fps": 45.75960951799878,
+    "logic_ms": 10,
+    "flags": "-Os,int32",
+    "scope": "Two-playercompetitive,originalHUD/palette,newcadence;fails50fps sustained"
+  },
+  "short_single_test": {
+    "game_frames": 1500,
+    "pal_ticks": 1504,
+    "max_gap": 2,
+    "average_fps": 49.86702127659574,
+    "logic_ms": 10,
+    "flags": "-Os -mshort",
+    "mode": "F1single",
+    "boot": "Own220byte HUNK Execute + game +startup,DOS0,noWorkbenchtools",
+    "scope": "No claim two-playerperformance; O2coop testnext"
+  },
+  "native_boot_artifact": {
+    "image": "emulators/a500-512-qa/DoublePacman-native-boot.adf",
+    "files": [
+      "DoublePacman",
+      "c/Execute",
+      "s/startup-sequence"
+    ],
+    "launcher_sha256": "85103d85b2db4ea181f892bbc6ce41fbff432e429989b12eb511b7575aeb28a9",
+    "launcher_size": 220,
+    "boot_verified": "A500OCS512KBnoHDD cold boot title,F1single,1500frames automaticDOSreturn",
+    "no_workbench_utilities": true,
+    "not_release": "Test binary autoexits1500frames"
+  },
+  "audio_capture": {
+    "attempt": "CUA system audio",
+    "result": "Unavailable:model lacks audio input",
+    "no_listening_pass": true
+  },
+  "blitter_qa_reportfix": {
+    "status": "PASS",
+    "checks": 521600,
+    "errors": 0,
+    "first_xy": 4294967295,
+    "chip_free_after_close": 257176,
+    "platform": "FS-UAE A500, 68000 OCS PAL, 512KB chip, zero slow/fast, CPU/memory/blitter cycle exact",
+    "hunk_sha256": "c99fdf3d031ada8aff61de5d821a82e842d3f867cf5b7937175b184b520872df",
+    "scope": "16 shifts, opaque/transparent, overlap, word-rounded background copy, right-edge clipping; normal AmigaDOS return",
+    "previous_failure": "2073 pixel mismatches first x304 y11; next candidate Guru due reporter stack-address corruption; fix repeats zero errors",
+    "not_proven": [
+      "physical joysticks",
+      "whole game parity",
+      "performance of latest game"
+    ]
+  },
+  "generic_keyboard_qa": {
+    "status": "PASS",
+    "input0_mask": 63,
+    "input1_mask": 63,
+    "poll_frames": 1913,
+    "missing": 0,
+    "escape_returns_dos": true,
+    "emulator_ports": "both none, so arrow keys reach raw Amiga keyboard",
+    "isolation": "visual six bits player0 and zero player1 before player1 keys; not per-key numerical exclusivity",
+    "diagnostic_hunk_sha256": "01e2da205a8ff103d112f3412f57b455778f72c4721d0c5f83f092bdc1de8280",
+    "launcher_sha256": "f65bb0c4fa341e27b080290cc383aa9ff3f71ef64c3aa7934be04470bbcfa2d0",
+    "scope": "generic input and cold-boot cleanup, no game assets"
+  },
+  "existing_adf_readonly_repeat": {
+    "adf_sha256": "e63c3098762024dda2566d8014b66b50089afb6ff877ff96469830c19e72f13e",
+    "hunk_sha256": "9ba2c0c5a1b92e83198c18d6b25ffd98fe99196f879e3990691c1fef599d42c1",
+    "cold_boot": "PASS title and F2 cooperative",
+    "frames": 1238,
+    "pal_ticks": 1341,
+    "max_gap": 2,
+    "calculated_fps": 46.15958240119314,
+    "exit": "Escape returned directly to AmigaDOS before suspected1500frame QA cap",
+    "chip_before_after": {
+      "available": 416856,
+      "in_use": 99008,
+      "maximum": 515864,
+      "largest": 416080,
+      "fast": 0
+    },
+    "controls": "arrows/WASD sent; no unambiguous per-player movement certification from screenshots; lives changed and scores remained0",
+    "scope": "Existing old instrumented ADF read-only; not latest candidate, not50fps, no disk modifications"
+  },
+  "ecs_existing_adf_final_attempt": {
+    "status": "INCOMPLETE",
+    "adf_sha256": "e63c3098762024dda2566d8014b66b50089afb6ff877ff96469830c19e72f13e",
+    "hunk_sha256": "9ba2c0c5a1b92e83198c18d6b25ffd98fe99196f879e3990691c1fef599d42c1",
+    "config": "A500+, 512KB chip, slow0 fast0, 68000 real speed and cycle exact",
+    "observed": "FS-UAE initialized KS1.3 and input; CUA getApp timed out twice. No trustworthy screenshot/window binding, therefore no keys sent and no F3/performance/memory result",
+    "cleanup": "SIGINT sent only to own exec session37239; process exited0 with uae_quit/stopping",
+    "disk": "existing ADF opened read-only, no modifications"
+  },
+  "scope_correction": {
+    "native_adf": "DoublePacman-native-boot.adf currently contains blitter diagnostic, not game main",
+    "historical_3000_frames": "3000-frame measurements do not certify uninterrupted active gameplay; auto-exit could include idle/game-over states"
+  },
+  "ecs_existing_adf_retry": {
+    "status": "BOOT_F3_ESCAPE_PASS_PERFORMANCE_BELOW_50",
+    "same_old_adf_and_hunk_as_previous_attempt": true,
+    "config": "A500+ ECS 512KB chip slow0 fast0 68000 real cycle exact",
+    "frames": 638,
+    "pal_ticks": 705,
+    "max_gap": 3,
+    "fps": 45.248226950354606,
+    "input": "F3 entered game; yellow moved from spawn to bottom corridor and score50 visible; blue movement not independently certified",
+    "escape_returns_dos": true,
+    "chip_before_after_identical": {
+      "available": 416856,
+      "in_use": 99008,
+      "maximum": 515864,
+      "largest": 416080,
+      "fast": 0
+    },
+    "exit": "manual Escape at638frames, before old instrumented cap; own window closed normally",
+    "read_only": true
+  }
+}

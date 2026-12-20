@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "cpu": "68000",
+  "memory_bytes": 524288,
+  "machine68k": "0.5.3",
+  "compiler": "m68k-elf-gcc (GCC) 16.2.0",
+  "compiler_flags": [
+    "-m68000",
+    "-mshort",
+    "-O2",
+    "-ffreestanding",
+    "-fno-builtin",
+    "-fno-pic",
+    "-fno-common",
+    "-nostdlib",
+    "-fdata-sections",
+    "-ffunction-sections"
+  ],
+  "ocs_sha256": "524cd06c8336cb512e667054ec2a4e185347d1f17d33c4db545a0a6571a14876",
+  "art_sha256": "83302d9acf3a32fc421ea42f8dc5f6b4ef4b1f74c6f3c08e9ce93ca636c9a6b5",
+  "probe_sha256": "ae9ed436bd4ab8b877b5bb627657894a4501cf47f1f6ffebc676d23c543ebcc2",
+  "bank_count": 2,
+  "empty_tile": 22,
+  "consumables": [
+    23,
+    24,
+    93
+  ],
+  "map_cases": 3360,
+  "edge_cases": 1240,
+  "independent_buffer_cases": 620,
+  "invalid_cases": 18,
+  "total_cases": 5238,
+  "buffers_checked_per_case": 2,
+  "guard_bytes_per_side": 64,
+  "pixel_planes_per_buffer": 5,
+  "observed_buffer_writes": 469800,
+  "scope": "Memory and 68000 execution with simulated blitter busy status. No display, hardware or PAL timing claim."
+}

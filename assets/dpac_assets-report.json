@@ -1,0 +1,26 @@
+{
+  "game_base_slots": 29,
+  "band_worst_slots": 32,
+  "fin_exact_pixels": 63479,
+  "fin_changes": 2526,
+  "fin_waits": 349,
+  "fin_code_bytes": 16108,
+  "fin_ops": 2970,
+  "egg_glyphs": 68,
+  "egg_slots": 11,
+  "bytes": {
+    "lvl": 63327,
+    "sprite_words_bytes": 23480,
+    "fruit": 975,
+    "salida": 4928,
+    "gameo": 677,
+    "fin": 26776,
+    "fin_changes": 29336,
+    "font": 1024,
+    "palettes": 3072,
+    "egg": 4608
+  },
+  "bytes_total": 158203,
+  "fin_exact_percent": 99.19,
+  "sprites_unique": 95
+}

@@ -1,0 +1,20 @@
+{
+  "adf_sha256": "af36f1b44e473e2c1bf64e6edad2f98f09519fc159b19f5fee4a9f06cf5a24a9",
+  "disk": "DoublePacman.adf",
+  "files": {
+    "c/execute": {
+      "bytes": 236,
+      "sha256": "ced40e6b70a4e663ae95339b8de2660cd44d88e9670b423e6f3a568f9ce34d21"
+    },
+    "doublepacman": {
+      "bytes": 224200,
+      "sha256": "04f2ede4b5a6454da6e93df46d5cfcfdc762bdcace0523445927b1f772bcea6b"
+    },
+    "s/startup-sequence": {
+      "bytes": 13,
+      "sha256": "1e3240a7d4d38e1e657829725e3ffd5a58157b680ae58d5849eddbd260374bbf"
+    }
+  },
+  "identity_match": true,
+  "issues": []
+}

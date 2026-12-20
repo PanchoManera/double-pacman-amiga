@@ -1,0 +1,12 @@
+# Build output
+*.elf
+/out/
+/build/
+tests/oracle/pascal/build/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

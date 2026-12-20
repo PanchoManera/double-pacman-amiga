@@ -1,0 +1,5 @@
+# Original executable RNG inspection
+
+OfficialZIP SHA256 a1d48a73ec21c267d032e5f5cf67b761d3147f7a4492fba371304d4f4126e2a7, PACMAN.EXE39024bytes. MZ header1904bytes. Call target from fruit random900:far06e6:1050 =>file34336. 16bit instructions multiply seed low byrange, preserve highword, multiplyseed high byrange, carryadd, returnDX: matches high32(seed*range), no64bit runtime needed. RNGupdate atfile34429 containslowword multiplier8405 and arithmetic highword; BorlandLCG coefficient134775813 andincrement1. Webcrossreferencehttps://people.cs.nycu.edu.tw/~tsaiwn/introcs/00_CS2/sisc/runtime_error_200_div_by_0/www.merlyn.demon.co.uk/pas-rand.htm .
+
+Port usesuint32 wrapping seed andbounded highword multiplication. Seed1994 is deterministic testdefault, nottheoriginalDOSclock Randomize value. Randomcallsfornormal/cagado/ojitosarelimitedtorelevantjunctionbranches, withspecialoverrides notconsumingrandom. Endtoend identical sequences still require executabletrace withsame initialseed andmatchingcallorder; no suchruntimeclaimyet.

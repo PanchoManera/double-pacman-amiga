@@ -1,0 +1,17 @@
+# Programa completo, modo test (nivel 7): F1 (game over por sacrificio),
+# despues F3+F2 juntas (gana F2: competitive := false), F1 queda apretada en el
+# epilogo y arranca la tercera partida, que termina con Esc; Esc sigue
+# apretada en el epilogo y el menu sale del programa.
+menu 1
+param test
+nivini 7
+iterations 9000
+seeds 1000 2000 3000
+keys 3 59
+keys 4 2
+epikeys 1
+keys 2500 61 60
+keys 2501 2 3 75
+epikeys 2 59
+keys 6000 1
+epikeys 3 1

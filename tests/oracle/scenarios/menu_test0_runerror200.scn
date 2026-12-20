@@ -1,0 +1,8 @@
+# Modo test con nivel 0: el registro 0 de PACMAN.LVL tiene velp = 0 y la
+# primera iteracion termina en Runtime error 200 (c_principal mod velp).
+menu 1
+param test
+nivini 0
+iterations 3000
+keys 2 60
+keys 3 72 17

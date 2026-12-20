@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "tests": 4,
+  "failures": 0,
+  "errors": 0,
+  "machine68k": "0.5.3",
+  "cpu": "M68000",
+  "ram_bytes": 524288,
+  "hunk_sha256": "09652d90f31ecc2e0efb3a14a87796875e60573eb7c332505df676202ca2d95e",
+  "elf_sha256": "95e61e2066e588d5969ec7d11a7b8ef6c4fd71807e2ef22a20ce6565046070db",
+  "symbols": {
+    "dp_platform_joystick": "0x1250",
+    "dp_ocs_input": "0x79a",
+    "dp_ocs_input_mode": "0xf1a",
+    "keys": "0x393ba"
+  },
+  "mmio": {
+    "JOY0DAT": "0xdff00a",
+    "JOY1DAT": "0xdff00c",
+    "CIAA_PRA": "0xbfe001",
+    "CIAA_ICR": "0xbfed01"
+  },
+  "coverage": {
+    "physical_direction_fire_vectors": 36,
+    "fire_bit_pairs": 4,
+    "player_modes": 3,
+    "invalid_port": 1,
+    "keyboard_isolation_and_merge": true,
+    "player1_socket": "JOY1DAT",
+    "player2_socket": "JOY0DAT",
+    "directions": [
+      "neutral",
+      "up",
+      "down",
+      "left",
+      "right",
+      "up-left",
+      "up-right",
+      "down-left",
+      "down-right"
+    ]
+  },
+  "execution_command": "python3 -B tests/joystick_68000_test.py --hunk \"$TEMP_QA/DoublePacman\" --elf \"$TEMP_QA/DoublePacman.elf\"",
+  "scope": "Input routines of the playable HUNK, 68000 with simulated MMIO. No physical joystick or chipset timing claim."
+}

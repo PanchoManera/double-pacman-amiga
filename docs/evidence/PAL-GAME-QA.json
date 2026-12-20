@@ -1,0 +1,269 @@
+[
+  {
+    "agreement": {
+      "ok": true,
+      "binary_sha256": "eede2ceb32e6945235bd4f45fb5254f4f19744a5b9ee014049c6cd6e8c186cf7",
+      "input_trace_sha256": "0aae2d93a7f2b2babb8141a0d830049ddc1177c2ea2faea50e980d29b35e18ae",
+      "frames": 3000,
+      "level": 1,
+      "mode": "cooperative",
+      "scope": "Matched observed states on OCS/ECS in the sampled window only. No claim about other levels, original DOS fidelity, sound or graphics."
+    },
+    "runs": [
+      {
+        "ok": true,
+        "classification": "active_pal_50hz_trace",
+        "frames": 3000,
+        "seconds": 60.0,
+        "fps": 50,
+        "errors": [],
+        "scope": "Trace consistency only; authenticity, realtime host speed, all-level coverage and tear-free presentation not established.",
+        "chipset": "OCS",
+        "mode": "cooperative",
+        "adf": "aa2484db90fde1c44ada7ecfe9a0e3ce4044dd0cc741912d317df1474b60efad",
+        "input_sha256": "0aae2d93a7f2b2babb8141a0d830049ddc1177c2ea2faea50e980d29b35e18ae",
+        "binary": "eede2ceb32e6945235bd4f45fb5254f4f19744a5b9ee014049c6cd6e8c186cf7",
+        "raw_sha256": "9c28de399c52a394f274fadb0da0123006d7f75af49e571cff6032d156c4705f",
+        "ticks": 3000,
+        "measured_fps": 50.0,
+        "chip_free": 71600,
+        "mean_lines": 175.1,
+        "max_lines": 250,
+        "over_budget": 0,
+        "phase_range": [
+          250
+        ],
+        "movement": 15862,
+        "tick": 5745,
+        "events": [
+          147,
+          4,
+          0,
+          5,
+          1,
+          0
+        ],
+        "config_sha256": "292056ddc6bb8e8b1ac7cc34eb3d9a56acee21335050740e09cad0f418a16053",
+        "version": "3.2.35",
+        "controls": "-m68000 -mshort -O2 -DDP_CAPTURE -DDP_QA_MODE=0 -DDP_QA_FRAMES=3000",
+        "previous_logic_replay": "PASS mode 0, 100 DOS maps, 3000 frames, 18000 actor endpoints, ticks 5745, score 670/1360, lives 3/3, event frames 147 4 0 5 1 0"
+      },
+      {
+        "ok": true,
+        "classification": "active_pal_50hz_trace",
+        "frames": 3000,
+        "seconds": 60.0,
+        "fps": 50,
+        "errors": [],
+        "scope": "Trace consistency only; authenticity, realtime host speed, all-level coverage and tear-free presentation not established.",
+        "chipset": "ECS",
+        "mode": "cooperative",
+        "adf": "aa2484db90fde1c44ada7ecfe9a0e3ce4044dd0cc741912d317df1474b60efad",
+        "input_sha256": "0aae2d93a7f2b2babb8141a0d830049ddc1177c2ea2faea50e980d29b35e18ae",
+        "binary": "eede2ceb32e6945235bd4f45fb5254f4f19744a5b9ee014049c6cd6e8c186cf7",
+        "raw_sha256": "9c28de399c52a394f274fadb0da0123006d7f75af49e571cff6032d156c4705f",
+        "ticks": 3000,
+        "measured_fps": 50.0,
+        "chip_free": 71600,
+        "mean_lines": 175.1,
+        "max_lines": 250,
+        "over_budget": 0,
+        "phase_range": [
+          250
+        ],
+        "movement": 15862,
+        "tick": 5745,
+        "events": [
+          147,
+          4,
+          0,
+          5,
+          1,
+          0
+        ],
+        "config_sha256": "0386eccdc246d8c368613b72c65d869fef3be08e70ca5ccbbc17f91bf3911f14",
+        "version": "3.2.35",
+        "controls": "-m68000 -mshort -O2 -DDP_CAPTURE -DDP_QA_MODE=0 -DDP_QA_FRAMES=3000",
+        "previous_logic_replay": "PASS mode 0, 100 DOS maps, 3000 frames, 18000 actor endpoints, ticks 5745, score 670/1360, lives 3/3, event frames 147 4 0 5 1 0"
+      }
+    ]
+  },
+  {
+    "agreement": {
+      "ok": true,
+      "binary_sha256": "14103578907ea68580b469b7a91af53f8fe21a62e89397fdd97297d85c96fb8d",
+      "input_trace_sha256": "0aae2d93a7f2b2babb8141a0d830049ddc1177c2ea2faea50e980d29b35e18ae",
+      "frames": 3000,
+      "level": 1,
+      "mode": "competitive",
+      "scope": "Matched observed states on OCS/ECS in the sampled window only. No claim about other levels, original DOS fidelity, sound or graphics."
+    },
+    "runs": [
+      {
+        "ok": true,
+        "classification": "active_pal_50hz_trace",
+        "frames": 3000,
+        "seconds": 60.0,
+        "fps": 50,
+        "errors": [],
+        "scope": "Trace consistency only; authenticity, realtime host speed, all-level coverage and tear-free presentation not established.",
+        "chipset": "OCS",
+        "mode": "competitive",
+        "adf": "9fe97a313839b9acf2259266f163f275714ed4a23b8b1bef1816f8eebacc2619",
+        "input_sha256": "0aae2d93a7f2b2babb8141a0d830049ddc1177c2ea2faea50e980d29b35e18ae",
+        "binary": "14103578907ea68580b469b7a91af53f8fe21a62e89397fdd97297d85c96fb8d",
+        "raw_sha256": "63c7a04da789f1e00491a8f535333243d2580b7b5b4141aa4420055c03b13792",
+        "ticks": 3000,
+        "measured_fps": 50.0,
+        "chip_free": 71584,
+        "mean_lines": 175.92,
+        "max_lines": 250,
+        "over_budget": 0,
+        "phase_range": [
+          250
+        ],
+        "movement": 15862,
+        "tick": 5745,
+        "events": [
+          147,
+          4,
+          0,
+          5,
+          1,
+          0
+        ],
+        "config_sha256": "4ba8540325da91699f402ea5138898262752a20420addfa4da2841c270b35420",
+        "version": "3.2.35",
+        "controls": "-m68000 -mshort -O2 -DDP_CAPTURE -DDP_QA_MODE=1 -DDP_QA_FRAMES=3000",
+        "previous_logic_replay": "PASS mode 1, 100 DOS maps, 3000 frames, 18000 actor endpoints, ticks 5745, score 670/1360, lives 3/3, event frames 147 4 0 5 1 0"
+      },
+      {
+        "ok": true,
+        "classification": "active_pal_50hz_trace",
+        "frames": 3000,
+        "seconds": 60.0,
+        "fps": 50,
+        "errors": [],
+        "scope": "Trace consistency only; authenticity, realtime host speed, all-level coverage and tear-free presentation not established.",
+        "chipset": "ECS",
+        "mode": "competitive",
+        "adf": "9fe97a313839b9acf2259266f163f275714ed4a23b8b1bef1816f8eebacc2619",
+        "input_sha256": "0aae2d93a7f2b2babb8141a0d830049ddc1177c2ea2faea50e980d29b35e18ae",
+        "binary": "14103578907ea68580b469b7a91af53f8fe21a62e89397fdd97297d85c96fb8d",
+        "raw_sha256": "63c7a04da789f1e00491a8f535333243d2580b7b5b4141aa4420055c03b13792",
+        "ticks": 3000,
+        "measured_fps": 50.0,
+        "chip_free": 71584,
+        "mean_lines": 175.92,
+        "max_lines": 250,
+        "over_budget": 0,
+        "phase_range": [
+          250
+        ],
+        "movement": 15862,
+        "tick": 5745,
+        "events": [
+          147,
+          4,
+          0,
+          5,
+          1,
+          0
+        ],
+        "config_sha256": "2db9e47e2961e453f6c7236eaee622f413fccff87d2eacbc1b732dd7d8606501",
+        "version": "3.2.35",
+        "controls": "-m68000 -mshort -O2 -DDP_CAPTURE -DDP_QA_MODE=1 -DDP_QA_FRAMES=3000",
+        "previous_logic_replay": "PASS mode 1, 100 DOS maps, 3000 frames, 18000 actor endpoints, ticks 5745, score 670/1360, lives 3/3, event frames 147 4 0 5 1 0"
+      }
+    ]
+  },
+  {
+    "agreement": {
+      "ok": true,
+      "binary_sha256": "e86de26cb68158a2a19b3ec418ef252969203a8dd717d24169e6f28b1340ab2d",
+      "input_trace_sha256": "0aae2d93a7f2b2babb8141a0d830049ddc1177c2ea2faea50e980d29b35e18ae",
+      "frames": 3000,
+      "level": 1,
+      "mode": "single",
+      "scope": "Matched observed states on OCS/ECS in the sampled window only. No claim about other levels, original DOS fidelity, sound or graphics."
+    },
+    "runs": [
+      {
+        "ok": true,
+        "classification": "active_pal_50hz_trace",
+        "frames": 3000,
+        "seconds": 60.0,
+        "fps": 50,
+        "errors": [],
+        "scope": "Trace consistency only; authenticity, realtime host speed, all-level coverage and tear-free presentation not established.",
+        "chipset": "OCS",
+        "mode": "single",
+        "adf": "ef5a0f2b28035888783aaee9bc63e64f7b0ad276a25536e6cb3b65bdb462172c",
+        "input_sha256": "0aae2d93a7f2b2babb8141a0d830049ddc1177c2ea2faea50e980d29b35e18ae",
+        "binary": "e86de26cb68158a2a19b3ec418ef252969203a8dd717d24169e6f28b1340ab2d",
+        "raw_sha256": "5a4c96c6240fbd73cdc2045a2ed0cb86a23d465d552e2d81954fecebded50ed3",
+        "ticks": 3000,
+        "measured_fps": 50.0,
+        "chip_free": 71584,
+        "mean_lines": 152.41,
+        "max_lines": 219,
+        "over_budget": 0,
+        "phase_range": [
+          250
+        ],
+        "movement": 13350,
+        "tick": 5847,
+        "events": [
+          116,
+          4,
+          1,
+          2,
+          0,
+          0
+        ],
+        "config_sha256": "aa0702018bcad43adb67576f1382adf4000b4fa08339a7ec7fe189c753957029",
+        "version": "3.2.35",
+        "controls": "-m68000 -mshort -O2 -DDP_CAPTURE -DDP_QA_MODE=2 -DDP_QA_FRAMES=3000",
+        "previous_logic_replay": "PASS mode 2, 100 DOS maps, 3000 frames, 18000 actor endpoints, ticks 5847, score 1400/0, lives 3/0, event frames 116 4 1 2 0 0"
+      },
+      {
+        "ok": true,
+        "classification": "active_pal_50hz_trace",
+        "frames": 3000,
+        "seconds": 60.0,
+        "fps": 50,
+        "errors": [],
+        "scope": "Trace consistency only; authenticity, realtime host speed, all-level coverage and tear-free presentation not established.",
+        "chipset": "ECS",
+        "mode": "single",
+        "adf": "ef5a0f2b28035888783aaee9bc63e64f7b0ad276a25536e6cb3b65bdb462172c",
+        "input_sha256": "0aae2d93a7f2b2babb8141a0d830049ddc1177c2ea2faea50e980d29b35e18ae",
+        "binary": "e86de26cb68158a2a19b3ec418ef252969203a8dd717d24169e6f28b1340ab2d",
+        "raw_sha256": "5a4c96c6240fbd73cdc2045a2ed0cb86a23d465d552e2d81954fecebded50ed3",
+        "ticks": 3000,
+        "measured_fps": 50.0,
+        "chip_free": 71584,
+        "mean_lines": 152.41,
+        "max_lines": 219,
+        "over_budget": 0,
+        "phase_range": [
+          250
+        ],
+        "movement": 13350,
+        "tick": 5847,
+        "events": [
+          116,
+          4,
+          1,
+          2,
+          0,
+          0
+        ],
+        "config_sha256": "5d687568ffa3b82aa62d18112b1a2ccf88fb5bb586b4badfaed75e554c523cc9",
+        "version": "3.2.35",
+        "controls": "-m68000 -mshort -O2 -DDP_CAPTURE -DDP_QA_MODE=2 -DDP_QA_FRAMES=3000",
+        "previous_logic_replay": "PASS mode 2, 100 DOS maps, 3000 frames, 18000 actor endpoints, ticks 5847, score 1400/0, lives 3/0, event frames 116 4 1 2 0 0"
+      }
+    ]
+  }
+]

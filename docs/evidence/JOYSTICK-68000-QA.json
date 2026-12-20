@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "tests": 4,
+  "failures": 0,
+  "errors": 0,
+  "machine68k": "0.5.3",
+  "cpu": "M68000",
+  "ram_bytes": 524288,
+  "hunk_sha256": "01e2da205a8ff103d112f3412f57b455778f72c4721d0c5f83f092bdc1de8280",
+  "elf_sha256": "4d0165941ed2ebd84b685a8bbce4bc4b1d879e9e8a5016f9e9bb6ce3b192d868",
+  "symbols": {
+    "dp_platform_joystick": "0x1158",
+    "dp_ocs_input": "0x77a",
+    "dp_ocs_input_mode": "0xe68",
+    "keys": "0x15be"
+  },
+  "mmio": {
+    "JOY0DAT": "0xdff00a",
+    "JOY1DAT": "0xdff00c",
+    "CIAA_PRA": "0xbfe001",
+    "CIAA_ICR": "0xbfed01"
+  },
+  "coverage": {
+    "physical_direction_fire_vectors": 36,
+    "fire_bit_pairs": 4,
+    "player_modes": 3,
+    "invalid_port": 1,
+    "keyboard_isolation_and_merge": true,
+    "player1_socket": "JOY1DAT",
+    "player2_socket": "JOY0DAT",
+    "directions": [
+      "neutral",
+      "up",
+      "down",
+      "left",
+      "right",
+      "up-left",
+      "up-right",
+      "down-left",
+      "down-right"
+    ]
+  },
+  "execution_command": "PYTHONPATH=/tmp/dpac-qa-boot-deps /tmp/dpac-tools/bin/python -B tests/joystick_68000_test.py --report docs/evidence/JOYSTICK-68000-QA.json",
+  "scope": "Existing generic input diagnostic function simulation only; mocked MMIO, no game/graphics execution, no physical joystick or chipset timing claim."
+}

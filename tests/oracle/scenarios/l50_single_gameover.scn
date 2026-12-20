@@ -1,0 +1,7 @@
+# Level 50, single player, pacman sacrifices every life as soon as it can:
+# five death sequences end in END gameover.
+level 50
+mode single
+iterations 5000
+seeds 0
+keys 1 2

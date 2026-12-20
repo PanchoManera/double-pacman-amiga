@@ -1,0 +1,321 @@
+{
+  "scope": "Original PACMAN.EXE routines executed under DOSBox0.74-3-3 via cloned main-replacement harness; game rendering/audio cost not measured",
+  "harness": {
+    "original_exe_sha256": "a047ee8fc1208347abe1a5f5445302254f4c42eab18f543eece8723fb1926ee3",
+    "patched_sha256": "03a7fee71ca26ac2d7870944fef8bfe6d604a66082104b4bb82989ad384d4765",
+    "patched_entry": 14711,
+    "patch_bytes": 358,
+    "relocations_removed": 22,
+    "scope": "only own cloned executable main replaced; original routines retained"
+  },
+  "runs": [
+    {
+      "cycles": 3000,
+      "iteration": 0,
+      "calibrated_ticks_per_ms": 7,
+      "waits": [
+        {
+          "configured_ms": 0,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 0,
+          "mean_ms_per_call": 0.0
+        },
+        {
+          "configured_ms": 1,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 11,
+          "mean_ms_per_call": 1.1
+        },
+        {
+          "configured_ms": 10,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 88,
+          "mean_ms_per_call": 8.8
+        },
+        {
+          "configured_ms": 20,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 186,
+          "mean_ms_per_call": 18.6
+        }
+      ],
+      "rng_direct_original_exe_matches": true,
+      "process_wall_seconds": 4.379628875001799,
+      "trace_sha256": "52555625938bcd71f32294e529eee04ab97a3c48d5ab63f25b1ed091903d1450"
+    },
+    {
+      "cycles": 3000,
+      "iteration": 1,
+      "calibrated_ticks_per_ms": 7,
+      "waits": [
+        {
+          "configured_ms": 0,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 0,
+          "mean_ms_per_call": 0.0
+        },
+        {
+          "configured_ms": 1,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 11,
+          "mean_ms_per_call": 1.1
+        },
+        {
+          "configured_ms": 10,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 88,
+          "mean_ms_per_call": 8.8
+        },
+        {
+          "configured_ms": 20,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 186,
+          "mean_ms_per_call": 18.6
+        }
+      ],
+      "rng_direct_original_exe_matches": true,
+      "process_wall_seconds": 4.365423957991879,
+      "trace_sha256": "741acbe0198a3c5e9adb83ec75252a280632f94cbab7b31f0637df4f0a918835"
+    },
+    {
+      "cycles": 3000,
+      "iteration": 2,
+      "calibrated_ticks_per_ms": 7,
+      "waits": [
+        {
+          "configured_ms": 0,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 0,
+          "mean_ms_per_call": 0.0
+        },
+        {
+          "configured_ms": 1,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 11,
+          "mean_ms_per_call": 1.1
+        },
+        {
+          "configured_ms": 10,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 88,
+          "mean_ms_per_call": 8.8
+        },
+        {
+          "configured_ms": 20,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 186,
+          "mean_ms_per_call": 18.6
+        }
+      ],
+      "rng_direct_original_exe_matches": true,
+      "process_wall_seconds": 4.187873875023797,
+      "trace_sha256": "a421e48aff9b21e687620d470c3480d8bf3c4073673b41ac328111f07c47c687"
+    },
+    {
+      "cycles": 10000,
+      "iteration": 0,
+      "calibrated_ticks_per_ms": 24,
+      "waits": [
+        {
+          "configured_ms": 0,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 0,
+          "mean_ms_per_call": 0.0
+        },
+        {
+          "configured_ms": 1,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 5,
+          "mean_ms_per_call": 0.5
+        },
+        {
+          "configured_ms": 10,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 94,
+          "mean_ms_per_call": 9.4
+        },
+        {
+          "configured_ms": 20,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 186,
+          "mean_ms_per_call": 18.6
+        }
+      ],
+      "rng_direct_original_exe_matches": true,
+      "process_wall_seconds": 4.20569983398309,
+      "trace_sha256": "3656ff9a9f41aa91c0be00223c41bd153b511a6f8b8552c5560875c3ac956131"
+    },
+    {
+      "cycles": 10000,
+      "iteration": 1,
+      "calibrated_ticks_per_ms": 24,
+      "waits": [
+        {
+          "configured_ms": 0,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 0,
+          "mean_ms_per_call": 0.0
+        },
+        {
+          "configured_ms": 1,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 6,
+          "mean_ms_per_call": 0.6
+        },
+        {
+          "configured_ms": 10,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 93,
+          "mean_ms_per_call": 9.3
+        },
+        {
+          "configured_ms": 20,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 187,
+          "mean_ms_per_call": 18.7
+        }
+      ],
+      "rng_direct_original_exe_matches": true,
+      "process_wall_seconds": 4.187232833006419,
+      "trace_sha256": "a8b6834605e19df1f8580bd1bcbc5215ecf57782021aa7d45b746b8c6f80e5e5"
+    },
+    {
+      "cycles": 10000,
+      "iteration": 2,
+      "calibrated_ticks_per_ms": 24,
+      "waits": [
+        {
+          "configured_ms": 0,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 0,
+          "mean_ms_per_call": 0.0
+        },
+        {
+          "configured_ms": 1,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 6,
+          "mean_ms_per_call": 0.6
+        },
+        {
+          "configured_ms": 10,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 93,
+          "mean_ms_per_call": 9.3
+        },
+        {
+          "configured_ms": 20,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 187,
+          "mean_ms_per_call": 18.7
+        }
+      ],
+      "rng_direct_original_exe_matches": true,
+      "process_wall_seconds": 4.206656207970809,
+      "trace_sha256": "53987551f6d74e03c402bb44ddcb7df479d724f7973816bac8d7b7e04aa647e2"
+    },
+    {
+      "cycles": 30000,
+      "iteration": 0,
+      "calibrated_ticks_per_ms": 73,
+      "waits": [
+        {
+          "configured_ms": 0,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 0,
+          "mean_ms_per_call": 0.0
+        },
+        {
+          "configured_ms": 1,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 6,
+          "mean_ms_per_call": 0.6
+        },
+        {
+          "configured_ms": 10,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 93,
+          "mean_ms_per_call": 9.3
+        },
+        {
+          "configured_ms": 20,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 187,
+          "mean_ms_per_call": 18.7
+        }
+      ],
+      "rng_direct_original_exe_matches": true,
+      "process_wall_seconds": 4.307448124978691,
+      "trace_sha256": "755a5290971886ab8f355f95c0b857fc21446daac707b1b21802617346133ac0"
+    },
+    {
+      "cycles": 30000,
+      "iteration": 1,
+      "calibrated_ticks_per_ms": 73,
+      "waits": [
+        {
+          "configured_ms": 0,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 0,
+          "mean_ms_per_call": 0.0
+        },
+        {
+          "configured_ms": 1,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 5,
+          "mean_ms_per_call": 0.5
+        },
+        {
+          "configured_ms": 10,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 94,
+          "mean_ms_per_call": 9.4
+        },
+        {
+          "configured_ms": 20,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 186,
+          "mean_ms_per_call": 18.6
+        }
+      ],
+      "rng_direct_original_exe_matches": true,
+      "process_wall_seconds": 4.133988417044748,
+      "trace_sha256": "180ef78114017f0b759b71f116a71d41bdea3f4906d10044e2988fea5e05454e"
+    },
+    {
+      "cycles": 30000,
+      "iteration": 2,
+      "calibrated_ticks_per_ms": 73,
+      "waits": [
+        {
+          "configured_ms": 0,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 0,
+          "mean_ms_per_call": 0.0
+        },
+        {
+          "configured_ms": 1,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 5,
+          "mean_ms_per_call": 0.5
+        },
+        {
+          "configured_ms": 10,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 94,
+          "mean_ms_per_call": 9.4
+        },
+        {
+          "configured_ms": 20,
+          "calls": 100,
+          "elapsed_dos_centiseconds": 186,
+          "mean_ms_per_call": 18.6
+        }
+      ],
+      "rng_direct_original_exe_matches": true,
+      "process_wall_seconds": 4.073699250002392,
+      "trace_sha256": "c737966a2c265a33a07f5bee3096c0c076321013ec6ed1ed75c7f4d766731bc9"
+    }
+  ],
+  "rng_cases_per_run": 10,
+  "all_rng_direct_original_exe_match": true
+}

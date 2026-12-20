@@ -1,0 +1,62 @@
+{
+  "environment": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "scope": "host C with address/undefined sanitizers; no chipset or hardware claim",
+  "cases": [
+    {
+      "name": "game_core_test",
+      "result": "PASS",
+      "output": "game core:11 checks PASS, state 764 bytes"
+    },
+    {
+      "name": "game_frame_test",
+      "result": "PASS",
+      "output": "pixel frame:7 checks PASS"
+    },
+    {
+      "name": "game_parity_test",
+      "result": "PASS",
+      "output": "Pascal parity: forced kill, fine0, rectangular collision, shared fear, extra life:PASS"
+    },
+    {
+      "name": "game_progression_test",
+      "result": "PASS",
+      "output": "100 levels decoded/progressed; no level101 read:PASS"
+    },
+    {
+      "name": "game_maps_test",
+      "result": "PASS",
+      "output": "100 original maps x3000frames bounded simulation:PASS"
+    },
+    {
+      "name": "game_rng_test",
+      "result": "PASS",
+      "output": "Borland RNG:10 bounded values and seed states PASS"
+    },
+    {
+      "name": "game_sound_test",
+      "result": "PASS",
+      "output": "Original audio:505ghost+502death frequencies, exact freeze/resume and overshoot PASS"
+    },
+    {
+      "name": "highscore_test",
+      "result": "PASS",
+      "output": "Highscore: original75-byte roundtrip, transactional rejection, exact sort, ties, signed extrema PASS"
+    },
+    {
+      "name": "game_gate_test",
+      "result": "PASS",
+      "output": "Ghost pen: canonical directions, gate closed339/open340, pause/audio freeze, no redraw event, nextlevel reset PASS"
+    }
+  ],
+  "sources": {
+    "game.h": "d24d3560e220744fd18d601c77cf5e321233b1ce9a1ae689f620740260ab054f",
+    "game.c": "5cbf9631bcceb5b5df9b9e7986f5d67da46ad9058dcc94ab7c72f7e3438e06e7",
+    "game_tick.inc": "428f85d065277d4898428e8e52a5168b4399d15ff4ac9805b3153a6a907cf68a",
+    "game_frame.inc": "5f3f729b82116ee970a934a3f1253dc284704cdb8194b58493b5ef749a8b6df0",
+    "game_ai.inc": "a6c498fb1ddd30eead05b66147918ca1cd2aec679ce4a825c1e6a7bbd4b4fb95",
+    "game_sound.inc": "8625583f1c02bff11499967c6c5e68d7d8ff47d07bf05879f4236b1da8318a12",
+    "highscore.c": "de9163df1c6494c79a7adc0660d71e219765cf27899a537d9d88383c2f2a1f54",
+    "highscore.h": "205d2b606ff967a1a4b63c7ae1a7315235647742d5068f00cc39e1920959fa96"
+  },
+  "ok": true
+}

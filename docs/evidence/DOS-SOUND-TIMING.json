@@ -1,0 +1,68 @@
+{
+  "scope": "Original ghost routine030a and death03df, calibratedwait_ms with ms_beep1; DOSBox0.74-3-3; DOScentisecondclock",
+  "runs": [
+    {
+      "cycles": 3000,
+      "iteration": 0,
+      "ticks1ms": 7,
+      "ghost_ms": 490,
+      "death_ms": 550
+    },
+    {
+      "cycles": 3000,
+      "iteration": 1,
+      "ticks1ms": 7,
+      "ghost_ms": 490,
+      "death_ms": 550
+    },
+    {
+      "cycles": 3000,
+      "iteration": 2,
+      "ticks1ms": 7,
+      "ghost_ms": 490,
+      "death_ms": 550
+    },
+    {
+      "cycles": 10000,
+      "iteration": 0,
+      "ticks1ms": 24,
+      "ghost_ms": 440,
+      "death_ms": 490
+    },
+    {
+      "cycles": 10000,
+      "iteration": 1,
+      "ticks1ms": 24,
+      "ghost_ms": 430,
+      "death_ms": 500
+    },
+    {
+      "cycles": 10000,
+      "iteration": 2,
+      "ticks1ms": 24,
+      "ghost_ms": 440,
+      "death_ms": 490
+    },
+    {
+      "cycles": 30000,
+      "iteration": 0,
+      "ticks1ms": 73,
+      "ghost_ms": 440,
+      "death_ms": 500
+    },
+    {
+      "cycles": 30000,
+      "iteration": 1,
+      "ticks1ms": 73,
+      "ghost_ms": 430,
+      "death_ms": 500
+    },
+    {
+      "cycles": 30000,
+      "iteration": 2,
+      "ticks1ms": 73,
+      "ghost_ms": 440,
+      "death_ms": 500
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Modo test con nivel 150: cargar_nivel lee fuera de PACMAN.LVL y termina en
+# Runtime error 100 ($I+).
+menu 1
+param test
+nivini 150
+iterations 3000
+keys 2 61

@@ -1,0 +1,149 @@
+{
+  "ok": true,
+  "cpu": "68000",
+  "ram_bytes": 524288,
+  "machine68k": "0.5.3",
+  "hunk_sha256": "09652d90f31ecc2e0efb3a14a87796875e60573eb7c332505df676202ca2d95e",
+  "elf_sha256": "95e61e2066e588d5969ec7d11a7b8ef6c4fd71807e2ef22a20ce6565046070db",
+  "original_file_sha256": "32e1dd20c7e2743307679bae04eab8d5ea20b50558975d37d79f5132b1e18460",
+  "playable_data_sha256": "a4b77a50c079bc9ed5df46c35cb87a8dcc60b89f9c496f5cb41562fa9379e123",
+  "playable_bytes": 62700,
+  "record_bytes": 627,
+  "symbols": {
+    "load": "0x1b5e",
+    "lev": "0x525a4",
+    "levels": "0x29b22",
+    "l": "0x525a6",
+    "dp_level_decode": "0x33ba"
+  },
+  "relocation_count": 1181,
+  "runs": [
+    {
+      "base": "0x10000",
+      "levels": "0x39b22",
+      "levels_end_exclusive": "0x4900e",
+      "decoded": 100,
+      "no_decode_at_lev": [
+        100,
+        101,
+        32768,
+        65535
+      ],
+      "sample": [
+        {
+          "level": 1,
+          "lev": 0,
+          "byte_offset": 0,
+          "argument_address": "0x39b22",
+          "record_sha256": "3adc5c9a8d707d4ffaa644daa44badf605008de37765c3232274ddd9e2c29d2e"
+        },
+        {
+          "level": 52,
+          "lev": 51,
+          "byte_offset": 31977,
+          "argument_address": "0x4180b",
+          "record_sha256": "f7e8534d1b0ce0dcb776dedb5640eeb472913eec80dbddc961728c63f70e689c"
+        },
+        {
+          "level": 53,
+          "lev": 52,
+          "byte_offset": 32604,
+          "argument_address": "0x41a7e",
+          "record_sha256": "bb4068f0112352686da4cec24bd1985a251bd93c906c47e5eab89429de593f04"
+        },
+        {
+          "level": 54,
+          "lev": 53,
+          "byte_offset": 33231,
+          "argument_address": "0x41cf1",
+          "record_sha256": "09cdea3fcb9d95894fb3d1e6e15fe9cfc13530db6bffca01f0c825ca82154ca1"
+        },
+        {
+          "level": 55,
+          "lev": 54,
+          "byte_offset": 33858,
+          "argument_address": "0x41f64",
+          "record_sha256": "af22d43a0a845bdc6ee44766318e503e9923c825178281ec96e0451de49126e1"
+        },
+        {
+          "level": 99,
+          "lev": 98,
+          "byte_offset": 61446,
+          "argument_address": "0x48b28",
+          "record_sha256": "966741e8b638b52324d3446b7af8b30642e09eca1261aa17c90f3b150b3ce2c0"
+        },
+        {
+          "level": 100,
+          "lev": 99,
+          "byte_offset": 62073,
+          "argument_address": "0x48d9b",
+          "record_sha256": "830fecba59efbfb082dc435f6321665e15c059b5272bd3a29dbc9e59460f3900"
+        }
+      ]
+    },
+    {
+      "base": "0x24fe4",
+      "levels": "0x4eb06",
+      "levels_end_exclusive": "0x5dff2",
+      "decoded": 100,
+      "no_decode_at_lev": [
+        100,
+        101,
+        32768,
+        65535
+      ],
+      "sample": [
+        {
+          "level": 1,
+          "lev": 0,
+          "byte_offset": 0,
+          "argument_address": "0x4eb06",
+          "record_sha256": "3adc5c9a8d707d4ffaa644daa44badf605008de37765c3232274ddd9e2c29d2e"
+        },
+        {
+          "level": 52,
+          "lev": 51,
+          "byte_offset": 31977,
+          "argument_address": "0x567ef",
+          "record_sha256": "f7e8534d1b0ce0dcb776dedb5640eeb472913eec80dbddc961728c63f70e689c"
+        },
+        {
+          "level": 53,
+          "lev": 52,
+          "byte_offset": 32604,
+          "argument_address": "0x56a62",
+          "record_sha256": "bb4068f0112352686da4cec24bd1985a251bd93c906c47e5eab89429de593f04"
+        },
+        {
+          "level": 54,
+          "lev": 53,
+          "byte_offset": 33231,
+          "argument_address": "0x56cd5",
+          "record_sha256": "09cdea3fcb9d95894fb3d1e6e15fe9cfc13530db6bffca01f0c825ca82154ca1"
+        },
+        {
+          "level": 55,
+          "lev": 54,
+          "byte_offset": 33858,
+          "argument_address": "0x56f48",
+          "record_sha256": "af22d43a0a845bdc6ee44766318e503e9923c825178281ec96e0451de49126e1"
+        },
+        {
+          "level": 99,
+          "lev": 98,
+          "byte_offset": 61446,
+          "argument_address": "0x5db0c",
+          "record_sha256": "966741e8b638b52324d3446b7af8b30642e09eca1261aa17c90f3b150b3ce2c0"
+        },
+        {
+          "level": 100,
+          "lev": 99,
+          "byte_offset": 62073,
+          "argument_address": "0x5dd7f",
+          "record_sha256": "830fecba59efbfb082dc435f6321665e15c059b5272bd3a29dbc9e59460f3900"
+        }
+      ]
+    }
+  ],
+  "scope": "Injected each lev directly, executed HUNK load() and decoder. Stopped on entry to dp_game_init/dp_game_next_level. No gameplay, level completion, graphics, disk boot or FPS claim."
+}

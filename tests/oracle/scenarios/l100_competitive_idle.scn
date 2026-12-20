@@ -1,0 +1,6 @@
+# Level 100 (last level, dificultad 600, velm 2, ret_fino 20/250), competitive,
+# no input for 2500 iterations: ghost AI and fruit timer only.
+level 100
+mode competitive
+iterations 2500
+seeds -1 2147483647

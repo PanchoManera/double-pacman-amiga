@@ -1,0 +1,195 @@
+{
+  "scope": "FS-UAE graphics-only diagnostic, unrelated to gameplay FPS.",
+  "OCS": {
+    "baseline": {
+      "chipset": "OCS",
+      "adf_sha256": "b60e67693a89b306d1b3cd3d7eb47bd5b13ac9366823068503cdf3b6b0abe9da",
+      "diagnostic_sha256": "bf625081d5cfa61bf3c80077d7eb638055d5d01730d5a5787dfc1edf009a3243",
+      "config_sha256": "0be417f04847dd10f1feee4e844d558feec7a32bafa2ab0761c578322f5da98c",
+      "raw_sha256": "0f192428e1d600d102e0b09ce8f5be41ebfae1a989e6d647f0357e93ebf95bcf",
+      "variant": "before",
+      "exit": 0,
+      "timings": {
+        "rects": {
+          "n": 128,
+          "mean_lines": 134.188,
+          "mean_ms": 8.6018,
+          "p95_lines": 136,
+          "max_lines": 136,
+          "errors": 0,
+          "missed": 0
+        },
+        "mixed": {
+          "n": 128,
+          "mean_lines": 175.148,
+          "mean_ms": 11.2275,
+          "p95_lines": 177,
+          "max_lines": 177,
+          "errors": 0,
+          "missed": 0
+        },
+        "edge": {
+          "n": 128,
+          "mean_lines": 148.031,
+          "mean_ms": 9.4892,
+          "p95_lines": 153,
+          "max_lines": 154,
+          "errors": 0,
+          "missed": 0
+        }
+      }
+    },
+    "candidate": {
+      "chipset": "OCS",
+      "adf_sha256": "3cea128503853f88579a9486827cc85b7977b2c38754007b2ca45ae326160087",
+      "diagnostic_sha256": "7939dfa3bac2e5b8ee4f49d16e1475836fac95090728263d8e3fa3e3cd22525c",
+      "config_sha256": "369f5667f89d54340d6fc46c017cecc76444b08dc1ecd80d727c128d8102f02f",
+      "raw_sha256": "3b301c935d85c0bbd17ce34fbfe768980581a11afe9f5ec5ebe126776658fac6",
+      "variant": "paired",
+      "exit": 0,
+      "timings": {
+        "rects": {
+          "n": 128,
+          "mean_lines": 104.805,
+          "mean_ms": 6.7182,
+          "p95_lines": 106,
+          "max_lines": 106,
+          "errors": 0,
+          "missed": 0
+        },
+        "mixed": {
+          "n": 128,
+          "mean_lines": 138.922,
+          "mean_ms": 8.9052,
+          "p95_lines": 140,
+          "max_lines": 140,
+          "errors": 0,
+          "missed": 0
+        },
+        "edge": {
+          "n": 128,
+          "mean_lines": 123.703,
+          "mean_ms": 7.9297,
+          "p95_lines": 128,
+          "max_lines": 129,
+          "errors": 0,
+          "missed": 0
+        }
+      }
+    },
+    "saved": {
+      "rects": {
+        "percent": 21.9,
+        "ms": 1.884
+      },
+      "mixed": {
+        "percent": 20.68,
+        "ms": 2.322
+      },
+      "edge": {
+        "percent": 16.43,
+        "ms": 1.559
+      }
+    }
+  },
+  "ECS": {
+    "baseline": {
+      "chipset": "ECS",
+      "adf_sha256": "b60e67693a89b306d1b3cd3d7eb47bd5b13ac9366823068503cdf3b6b0abe9da",
+      "diagnostic_sha256": "bf625081d5cfa61bf3c80077d7eb638055d5d01730d5a5787dfc1edf009a3243",
+      "config_sha256": "c5ddc29800b521c31ba57616de9f723f129835495a7fbf56e299915cc9345c1e",
+      "raw_sha256": "0f192428e1d600d102e0b09ce8f5be41ebfae1a989e6d647f0357e93ebf95bcf",
+      "variant": "before",
+      "exit": 0,
+      "timings": {
+        "rects": {
+          "n": 128,
+          "mean_lines": 134.188,
+          "mean_ms": 8.6018,
+          "p95_lines": 136,
+          "max_lines": 136,
+          "errors": 0,
+          "missed": 0
+        },
+        "mixed": {
+          "n": 128,
+          "mean_lines": 175.148,
+          "mean_ms": 11.2275,
+          "p95_lines": 177,
+          "max_lines": 177,
+          "errors": 0,
+          "missed": 0
+        },
+        "edge": {
+          "n": 128,
+          "mean_lines": 148.031,
+          "mean_ms": 9.4892,
+          "p95_lines": 153,
+          "max_lines": 154,
+          "errors": 0,
+          "missed": 0
+        }
+      }
+    },
+    "candidate": {
+      "chipset": "ECS",
+      "adf_sha256": "3cea128503853f88579a9486827cc85b7977b2c38754007b2ca45ae326160087",
+      "diagnostic_sha256": "7939dfa3bac2e5b8ee4f49d16e1475836fac95090728263d8e3fa3e3cd22525c",
+      "config_sha256": "95d6ec030dab2eedfca473d169336a66dcc5547f6241609578e924ac1a1e2d47",
+      "raw_sha256": "3b301c935d85c0bbd17ce34fbfe768980581a11afe9f5ec5ebe126776658fac6",
+      "variant": "paired",
+      "exit": 0,
+      "timings": {
+        "rects": {
+          "n": 128,
+          "mean_lines": 104.805,
+          "mean_ms": 6.7182,
+          "p95_lines": 106,
+          "max_lines": 106,
+          "errors": 0,
+          "missed": 0
+        },
+        "mixed": {
+          "n": 128,
+          "mean_lines": 138.922,
+          "mean_ms": 8.9052,
+          "p95_lines": 140,
+          "max_lines": 140,
+          "errors": 0,
+          "missed": 0
+        },
+        "edge": {
+          "n": 128,
+          "mean_lines": 123.703,
+          "mean_ms": 7.9297,
+          "p95_lines": 128,
+          "max_lines": 129,
+          "errors": 0,
+          "missed": 0
+        }
+      }
+    },
+    "saved": {
+      "rects": {
+        "percent": 21.9,
+        "ms": 1.884
+      },
+      "mixed": {
+        "percent": 20.68,
+        "ms": 2.322
+      },
+      "edge": {
+        "percent": 16.43,
+        "ms": 1.559
+      }
+    }
+  },
+  "source_sha256": {
+    "ocs-before.c": "40afa46538e0ce655ec3b7703855c78d73e95bbc9cbccf3c7f312a4c845cea10",
+    "ocs-paired.c": "3019fa8052863a4c303101418afad70ae0235bae2abf6b98b4c910d83ffe3b82",
+    "amiga_planar_bench.c": "c7e98d63ea14e2062b5f548cb8d845a86a65139ff4901a55e995e4de3be1c4b4",
+    "bench.py": "4d7c39245ee4c3736f13fa5d7bd9ac2f775f0cde4bd43a5e080afe281c043214"
+  },
+  "bank_id": "planar-qa-o2e1b12p",
+  "checks_per_boot": 41528
+}
